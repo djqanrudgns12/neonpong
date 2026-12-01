@@ -45,7 +45,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
   const speedPercent = Math.min(100, Math.max(10, ((ballSpeed - 820) / (2500 - 820)) * 100));
 
   return (
-    <div className="absolute inset-0 pointer-events-none flex flex-col justify-between p-6 select-none">
+    <div className="absolute inset-0 pointer-events-none flex flex-col justify-between px-4 pt-12 pb-5 md:p-6 select-none">
       {/* Top Header & Scoreboard */}
       <div className="flex items-start justify-between w-full">
         {/* Left Player Info */}
