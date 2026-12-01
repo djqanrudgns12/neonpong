@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Black+Han+Sans&family=Russo+One&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-jua: 'Jua', sans-serif;
+  --font-cyber-gothic: 'Black Han Sans', 'Russo One', sans-serif;
+}
+
+/* Neon Pong Cyberpunk Gothic Primary Font (Option 2: Black Han Sans + Russo One) */
+.font-cyber-gothic,
+.neon-pong-root {
+  font-family: 'Black Han Sans', 'Russo One', sans-serif !important;
+  letter-spacing: 0.04em;
+}
+
+body {
+  font-family: var(--font-jua);
+  background-color: #050512;
+  color: #4b5563;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
